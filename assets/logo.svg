@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="40" viewBox="0 0 180 40">
+  <rect width="180" height="40" rx="8" fill="#1f2937"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle"
+        font-family="Inter,Segoe UI,Arial" font-size="18" fill="#e5e7eb">Meus MD</text>
+</svg>
