@@ -1,0 +1,6 @@
+.venv/
+site/
+.mkdocs.local.yml
+*.zip
+__pycache__/
+GI

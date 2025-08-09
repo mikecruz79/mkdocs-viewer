@@ -1,0 +1,49 @@
+docs_dir: docs
+site_name: Meus MD
+
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Modo claro
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Modo escuro
+  features:
+    - content.code.copy
+    - navigation.instant
+    - navigation.sections
+  logo: assets/logo.svg
+  favicon: assets/favicon.svg
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - tables
+  - fenced_code
+  - codehilite
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+
+plugins:
+  - search
+  - exclude:
+      glob:
+        - "tmp/**"
+        - "**/*.bak"
+        - "**/*.tmp"
+        - "_*/**"
+        - "**/_*"
+        - "**/~*"
+        - "**/.DS_Store"
+        - "**/Thumbs.db"
